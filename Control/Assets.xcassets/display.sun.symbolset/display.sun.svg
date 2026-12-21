@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="3300" height="2200">
+  <g id="Notes">
+    <text style="stroke:none;fill:black;font-family:sans-serif;font-size:13;" transform="matrix(1 0 0 1 263 322)">Template v.4.0</text>
+  </g>
+  <g id="Guides">
+    <line id="Baseline-S" style="fill:none;stroke:#27AAE1;stroke-width:0.5;" x1="263" x2="3036" y1="696" y2="696"/>
+    <line id="Capline-S" style="fill:none;stroke:#27AAE1;stroke-width:0.5;" x1="263" x2="3036" y1="625.541" y2="625.541"/>
+    <line id="Baseline-M" style="fill:none;stroke:#27AAE1;stroke-width:0.5;" x1="263" x2="3036" y1="1126" y2="1126"/>
+    <line id="Capline-M" style="fill:none;stroke:#27AAE1;stroke-width:0.5;" x1="263" x2="3036" y1="1055.54" y2="1055.54"/>
+    <line id="Baseline-L" style="fill:none;stroke:#27AAE1;stroke-width:0.5;" x1="263" x2="3036" y1="1556" y2="1556"/>
+    <line id="Capline-L" style="fill:none;stroke:#27AAE1;stroke-width:0.5;" x1="263" x2="3036" y1="1485.54" y2="1485.54"/>
+    <line id="left-margin-Regular-M" style="fill:none;stroke:#00AEEF;stroke-width:0.5;" x1="1391" x2="1391" y1="1030" y2="1150"/>
+    <line id="right-margin-Regular-M" style="fill:none;stroke:#00AEEF;stroke-width:0.5;" x1="1487" x2="1487" y1="1030" y2="1150"/>
+  </g>
+  <g id="Symbols">
+    <g id="Regular-M" transform="matrix(1 0 0 1 1391 1126)">
+      <path d="M10 -76H86A10 10 0 0 1 96 -66V-26A10 10 0 0 1 86 -16H10A10 10 0 0 1 0 -26V-66A10 10 0 0 1 10 -76ZM11 -69A4 4 0 0 0 7 -65V-27A4 4 0 0 0 11 -23H85A4 4 0 0 0 89 -27V-65A4 4 0 0 0 85 -69Z"/>
+      <path d="M42 -16H54V-6H42Z"/>
+      <path d="M30 -6H66A3 3 0 0 1 69 -3V0H27V-3A3 3 0 0 1 30 -6Z"/>
+      <path d="M40 -46A8 8 0 1 0 56 -46A8 8 0 1 0 40 -46Z"/>
+      <path d="M60.5 -46A2.5 2.5 0 1 0 65.5 -46A2.5 2.5 0 1 0 60.5 -46Z"/>
+      <path d="M56.107 -35.393A2.5 2.5 0 1 0 61.107 -35.393A2.5 2.5 0 1 0 56.107 -35.393Z"/>
+      <path d="M45.5 -31A2.5 2.5 0 1 0 50.5 -31A2.5 2.5 0 1 0 45.5 -31Z"/>
+      <path d="M34.893 -35.393A2.5 2.5 0 1 0 39.893 -35.393A2.5 2.5 0 1 0 34.893 -35.393Z"/>
+      <path d="M30.5 -46A2.5 2.5 0 1 0 35.5 -46A2.5 2.5 0 1 0 30.5 -46Z"/>
+      <path d="M34.893 -56.607A2.5 2.5 0 1 0 39.893 -56.607A2.5 2.5 0 1 0 34.893 -56.607Z"/>
+      <path d="M45.5 -61A2.5 2.5 0 1 0 50.5 -61A2.5 2.5 0 1 0 45.5 -61Z"/>
+      <path d="M56.107 -56.607A2.5 2.5 0 1 0 61.107 -56.607A2.5 2.5 0 1 0 56.107 -56.607Z"/>
+    </g>
+  </g>
+</svg>
