@@ -1,7 +1,7 @@
 .PHONY: format check build run package release
 
 SWIFT_SOURCES := App Control Shared
-APP := build/Build/Products/Release/BrightX.app
+APP := /Applications/BrightX.app
 ARCHIVE := build/BrightX.xcarchive
 EXPORT_DIR := build/distribution
 EXPORTED_APP := $(EXPORT_DIR)/BrightX.app
@@ -29,7 +29,7 @@ package:
 	/usr/bin/codesign --verify --deep --strict "$(EXPORTED_APP)"
 	set -e; \
 		stage=$$(/usr/bin/mktemp -d "build/dmg.XXXXXXXX"); \
-		trap '/bin/rm -rf "$$stage"' EXIT; \
+		trap '/bin/rm -rf "$$stage" "$(EXPORT_DIR)" build/Build' EXIT; \
 		/bin/mkdir "$$stage/volume"; \
 		/usr/bin/ditto "$(EXPORTED_APP)" "$$stage/volume/BrightX.app"; \
 		/bin/ln -s /Applications "$$stage/volume/Applications"; \
